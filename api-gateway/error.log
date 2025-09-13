@@ -1,0 +1,5 @@
+{"level":"error","message":"Proxy error:","service":"api-gateway","timestamp":"2025-09-07T19:07:32.391Z"}
+{"level":"error","message":"Proxy error:","service":"api-gateway","timestamp":"2025-09-07T19:10:00.303Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error:","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2025-09-07T19:12:46.556Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error:","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2025-09-07T19:19:46.297Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error:","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2025-09-07T19:22:07.657Z"}

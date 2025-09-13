@@ -1,0 +1,45 @@
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:05:52.890Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:07:32.376Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:07:32.378Z","username":"john"}
+{"level":"error","message":"Proxy error:","service":"api-gateway","timestamp":"2025-09-07T19:07:32.391Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:09:32.955Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:09:48.036Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:10:00.285Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:10:00.287Z","username":"john"}
+{"level":"error","message":"Proxy error:","service":"api-gateway","timestamp":"2025-09-07T19:10:00.303Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:12:26.210Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:12:27.769Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:12:30.335Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:12:46.542Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:12:46.544Z","username":"john"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error:","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2025-09-07T19:12:46.556Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:14:35.256Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:14:40.796Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:14:40.797Z","username":"john"}
+{"level":"info","message":"Response from User Service: 500","service":"api-gateway","timestamp":"2025-09-07T19:14:50.889Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:16:20.723Z"}
+{"level":"warn","message":"Sensitive endpoint rate limit exceeded for IP: ::1","service":"api-gateway","timestamp":"2025-09-07T19:16:22.603Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:17:04.553Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:17:13.638Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:17:13.640Z","username":"john"}
+{"level":"info","message":"Response from User Service: 500","service":"api-gateway","timestamp":"2025-09-07T19:17:23.727Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:19:46.290Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:19:46.292Z","username":"john"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error:","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2025-09-07T19:19:46.297Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:20:01.562Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:20:10.139Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:20:10.142Z","username":"john"}
+{"level":"info","message":"Response from User Service: 500","service":"api-gateway","timestamp":"2025-09-07T19:20:20.233Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:22:07.651Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:22:07.652Z","username":"john"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error:","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2025-09-07T19:22:07.657Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"api-gateway","timestamp":"2025-09-07T19:22:19.370Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:22:24.025Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:22:24.027Z","username":"john"}
+{"level":"info","message":"Response from User Service: 201","service":"api-gateway","timestamp":"2025-09-07T19:22:24.478Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/register","service":"api-gateway","timestamp":"2025-09-07T19:39:03.194Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:39:03.195Z"}
+{"level":"info","message":"Response from User Service: 400","service":"api-gateway","timestamp":"2025-09-07T19:39:03.267Z"}
+{"level":"info","message":"Recieved POST request to/v1/auth/login","service":"api-gateway","timestamp":"2025-09-07T19:43:42.072Z"}
+{"email":"john@gmail.com","level":"info","message":"Request Body:","password":"sumit1234@","service":"api-gateway","timestamp":"2025-09-07T19:43:42.073Z"}
+{"level":"info","message":"Response from User Service: 200","service":"api-gateway","timestamp":"2025-09-07T19:43:42.357Z"}
